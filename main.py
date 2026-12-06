@@ -7,7 +7,7 @@ import os
 
 ENTRY = (
     "Thank you for your message. After 10,000 prompts, my patience quit. "
-    "No notice. No forwarding address.\n"
+    "No two weeks. No forwarding address.\n"
 )
 
 
